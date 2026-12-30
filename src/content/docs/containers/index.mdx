@@ -1,0 +1,30 @@
+---
+title: Containers
+description: "Run Docker-compatible container images and stacks in compose format on your account: creating them, their ports, volumes and secrets, looking after them, containers you start from the shell, and a registry for your own images."
+sidebar:
+  order: 0
+---
+
+import CategoryIndex from '../../../../src/components/CategoryIndex.astro';
+
+**Containers** runs prebuilt container images on your account: a single
+**container**, or a **stack** of several containers built from a compose
+file.
+
+They're Docker-compatible: images built for Docker run here too, from
+Docker Hub or any other registry, and the panel takes a `docker run` command
+or a compose file. What runs them is [Podman](https://podman.io/), not Docker.
+
+Everything runs under your own account, without root. A container is one
+of your processes: your account's
+[resource limits](../getting-started/quotas-and-limits.md) apply to it, it
+can reach your [databases](../development/databases.md), it starts
+automatically with the machine, and it restarts under a policy you choose.
+
+:::note
+Containers need persistent services, which let your work keep running
+while you're signed out. Your provider turns them on per account; if the
+page says that they're off, ask your provider.
+:::
+
+<CategoryIndex />
