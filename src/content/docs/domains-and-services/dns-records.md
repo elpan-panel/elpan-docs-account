@@ -41,6 +41,31 @@ A custom SPF record on a name that already has a generated one is merged
 with it into one published record, marked **Merged**. They don't conflict.
 :::
 
+### When your DNS provider has no room for all of them
+
+Some DNS providers hold only so many records for a domain. Cloudflare's free
+plan holds 200, and every website name takes about seven of them.
+
+When they don't all fit, the panel leaves out the records nothing depends on
+and marks them **Left out**. Your websites and your mail keep working without
+them:
+
+| Left out first to last | What you lose without them |
+| --- | --- |
+| Records that repeat what is already so | Nothing you would notice. |
+| Records that make something faster or easier to set up | Some mail and calendar apps ask for the server's name, and a browser's first visit to a website takes a little longer. |
+| Records that protect against forgery and misuse | Names that send no mail are easier to forge, and any certificate authority may issue for your domain. |
+
+Addresses, mail delivery, SPF, DKIM, DMARC on a mail domain, and every record
+you add yourself are never left out. The zone's **General** tab says how many
+records fit and how many are left out. They're published again by themselves
+once there is room, e.g. after you remove a website or move to a larger plan at
+the provider.
+
+If even the records your domain needs don't fit, the zone says so in red.
+Remove records you no longer use, or choose a larger plan or another
+[backend](#publish-the-zone-at-another-dns-provider).
+
 ### Temporary records
 
 The panel adds a temporary record when a job needs one, e.g. the
@@ -98,6 +123,7 @@ record itself, so the reason is where the record is:
 | **Name server address** | The address of one of this domain's name servers. Remove it and the domain becomes unreachable. |
 | **Missing glue** | A name server you delegate to is inside the zone you delegate away, with no address record for it here. Add an A or AAAA record for that name. |
 | **Missing address** | One of this domain's name servers has no address record in this zone. The domain can't be resolved at all until you add one. |
+| **Left out** | Your DNS provider has no room for it, and nothing depends on it. See [When your DNS provider has no room for all of them](#when-your-dns-provider-has-no-room-for-all-of-them). |
 | **Not answering** | Another record at the same name and type is published instead of this one. |
 | **Null mail record** | The panel published a record saying the name sends and receives no mail. |
 
@@ -184,7 +210,9 @@ you switch, or they're deleted.
 :::
 
 Nothing is deleted at the provider a zone leaves. With **Manual update**,
-the panel changes nothing at your DNS server; you do.
+the panel changes nothing at your DNS server; you do. **Publication Queue**
+then lists the records to enter there, and under **Optional Records** those
+that everything works without.
 
 ## When a change has not reached the name servers
 
