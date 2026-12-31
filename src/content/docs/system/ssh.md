@@ -58,7 +58,7 @@ Host srv1.kerinci-data.test
     HostName srv1.kerinci-data.test
     User you
     Port PORT
-    IdentityFile ~/.ssh/id_ed25519
+    IdentityFile ~/.ssh/id_ecdsa
 ```
 
 Every tool that calls `ssh` then takes the port from that file, including
@@ -95,18 +95,22 @@ use your panel session or your terminal can add one. Look at the list when
 you suspect somebody else was in your account.
 
 :::caution[Paste the public half]
-That's the contents of `~/.ssh/id_ed25519.pub`, the file *with* the `.pub`
+That's the contents of `~/.ssh/id_ecdsa.pub`, the file *with* the `.pub`
 suffix. The private half never leaves your machine; the panel has no use
 for it.
 :::
 
-The panel accepts Ed25519, RSA, ECDSA on P-384 or P-521, and
-`sk-ssh-ed25519` for a security key. Ed25519 is the right default for a
-new key:
+The panel accepts ECDSA on P-384 or P-521, RSA, Ed25519, and
+`sk-ssh-ed25519` for a security key. ECDSA on P-384 is the right default
+for a new key; if one of your tools doesn't take it, use RSA of 3072 bits
+or more:
 
 ```bash
-ssh-keygen -t ed25519 -C "you@your-laptop"
+ssh-keygen -t ecdsa -b 384 -C "you@your-laptop"
 ```
+
+Keep the `-b 384`: without it, `ssh-keygen` makes a key on P-256, which the
+panel refuses.
 
 A key line can carry the standard `authorized_keys` option prefix before
 the key type, to limit what the key can do, e.g. `restrict`, `no-pty`,
@@ -134,9 +138,9 @@ wrote it.
 ## Verify the server
 
 The first time you connect, SSH asks you to confirm the server's identity
-and prints a fingerprint. The SSH page lists the same fingerprints, one per
-host key type (Ed25519 and RSA), so you can compare instead of answering
-yes without evidence.
+and prints a fingerprint. The SSH page lists the server's fingerprints, one
+per host key type (ECDSA on P-384, Ed25519 and RSA). Compare the one of the
+type that `ssh` names instead of answering yes without evidence.
 
 The panel also publishes the fingerprints in DNS as SSHFP records. With a
 resolver that validates DNSSEC, your client makes the check itself and

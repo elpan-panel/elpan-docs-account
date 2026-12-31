@@ -79,7 +79,9 @@ under **Deploy key**. Add it to the repository, read-only:
 - **GitLab**: the project's **Settings**, **Repository**, **Deploy keys**.
 
 The key reaches that one repository, and read-only access means a leaked
-key can't change your code.
+key can't change your code. If it did leak, press **Replace** on the
+deployment's page, add the new key to the repository, and remove the old
+one there.
 
 The panel also has to trust the forge's *host key*, the key that proves
 the server answering is the forge. The keys of github.com, gitlab.com,
