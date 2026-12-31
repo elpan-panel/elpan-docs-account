@@ -31,9 +31,10 @@ The **Certificates** pages cover the three cases beyond that default:
 2. **A real certificate, automatically.** In the background, the panel
    requests one from a public certificate authority over the ACME protocol,
    the same mechanism as Let's Encrypt. The authority has to verify that
-   the domain reaches this server, so it can only issue once the domain's
-   DNS points here: immediately for a zone the panel hosts, otherwise as
-   soon as you point the name.
+   the domain is yours, so it can only issue once one of these is true:
+   your registrar names this panel's name servers for the domain, or the
+   name itself points to this server. The panel looks every hour, for as
+   long as it takes, so you can point a domain here months later.
 3. **Renewal, always.** A certificate renews automatically, well before it
    expires. There's nothing to remember each year.
 
@@ -105,14 +106,14 @@ There's no renew button; the panel schedules every renewal itself.
 
 | What you see | What it means |
 | --- | --- |
-| A browser warning on a very new domain | Normal. The placeholder is still in use. It corrects itself within minutes once DNS is right. |
-| A warning that persists | Almost always DNS. The domain doesn't resolve to this server yet, so the authority refuses to issue. Check the name at your registrar or under **DNS Records**. |
+| A browser warning on a very new domain, or one you just pointed here | Normal. The placeholder is still in use. It corrects itself once DNS is right, usually within minutes, at the latest after about an hour. |
+| A warning that persists | Almost always DNS. The domain's page in **Hosts Certificate Status** says what it waits for. If your DNS is elsewhere, check **every** address of the name, IPv6 too: one that still leads to an old server holds the certificate back. |
 | A refusal that names CAA | The domain's CAA records leave out the authority this server orders from. See [Allowed certificate authorities](allowed-certificate-authorities.md#this-servers-authority). |
 
-:::caution[Give the retries time]
+:::caution[Don't force a repeat]
 Certificate authorities apply strict rate limits, and too many requests can
-block a domain for days, so the panel retries at a deliberate pace. After
-you correct DNS, wait; don't force a repeat.
+block a domain for days. After you correct DNS, wait: the panel notices by
+itself.
 :::
 
 ## Request a Certificate

@@ -74,7 +74,7 @@ for everything below it.
 
 You don't set up certificates. Each domain starts with a placeholder
 certificate, and the panel replaces it with a trusted one once the domain
-resolves to this server.
+points to this server or uses this panel's name servers.
 
 :::note[A certificate warning at first is normal]
 Browsers warn about the placeholder until the real certificate arrives,
