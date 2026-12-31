@@ -1,0 +1,29 @@
+
+html .filepond--panel-root {
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+}
+html .filepond--drop-label,
+html .filepond--drop-label label {
+    color: var(--text-3);
+}
+html .filepond--label-action {
+    -webkit-text-decoration-color: var(--text-4);
+    text-decoration-color: var(--text-4);
+}
+html .filepond--item-panel {
+    background-color: var(--color-neutral-700);
+}
+html.dark .filepond--item-panel {
+    background-color: var(--input-border);
+}
+html [data-filepond-item-state=processing-complete] .filepond--item-panel {
+    background-color: var(--ok);
+}
+html [data-filepond-item-state*=invalid] .filepond--item-panel,
+html [data-filepond-item-state*=load-error] .filepond--item-panel {
+    background-color: var(--err);
+}
+html .filepond--credits {
+    color: var(--text-4);
+}

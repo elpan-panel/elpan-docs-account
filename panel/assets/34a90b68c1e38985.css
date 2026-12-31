@@ -1,0 +1,35 @@
+
+.icon {
+    width: 1.25em;
+    height: 1.25em;
+    display: inline-block;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+.icon-sm {
+    width: 1em;
+    height: 1em;
+}
+.icon-md {
+    width: 1.25em;
+    height: 1.25em;
+}
+.icon-lg {
+    width: 1.5em;
+    height: 1.5em;
+}
+.nav-link-text {
+    padding-left: 0.3rem;
+}
+.sidebar .nav-link .icon {
+    width: 1.5em;
+    height: 1.5em;
+}
+.btn .icon {
+    width: 1.125em;
+    height: 1.125em;
+}
+.sidebar-collapse-btn .icon {
+    width: 1em;
+    height: 1em;
+}

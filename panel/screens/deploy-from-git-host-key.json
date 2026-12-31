@@ -1,0 +1,15 @@
+{
+  "base": "stock",
+  "shots": [
+    {
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "fullPage": true
+    }
+  ],
+  "unused": [
+    "--color-accent-800",
+    "--color-accent-pale"
+  ]
+}

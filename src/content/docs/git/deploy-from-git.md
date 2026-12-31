@@ -87,7 +87,7 @@ codeberg.org and bitbucket.org come with the panel, so those need nothing.
 For any other server, the panel scans its key and shows the fingerprints
 to compare before you trust it.
 
-![The setup of a deployment from git.tambora-supply.test over SSH: the deploy key to add to the repository, and the forge's host key waiting for confirmation, with its fingerprint.](../../../assets/screens/deploy-from-git-host-key.png)
+![The setup of a deployment from git.tambora-supply.test over SSH: the deploy key to add to the repository, and the forge's host key waiting for confirmation, with its fingerprint.](../../../assets/screens/rendered/deploy-from-git-host-key.png)
 
 :::danger[Compare the fingerprints before you trust them]
 A key trusted without comparing lets another server pose as the forge and
@@ -124,7 +124,7 @@ here: the panel makes its webhook. Any other has its own **Webhook URL**
 and **Secret**, on its **Overview** tab (**Show** reveals the secret). Add
 a webhook to the repository with them:
 
-![A deployment's Overview tab after its first deploy: the live release, the webhook URL and its secret, and a key for a CI job.](../../../assets/screens/deploy-from-git-overview.png)
+![A deployment's Overview tab after its first deploy: the live release, the webhook URL and its secret, and a key for a CI job.](../../../assets/screens/rendered/deploy-from-git-overview.png)
 
 | Forge | Where | Fields |
 | --- | --- | --- |

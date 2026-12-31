@@ -1,0 +1,13 @@
+
+            .sidebar-start-collapsed .el-side { width: 64px; transition: none; }
+            .sidebar-start-collapsed .el-side .el-side-brand span,
+            .sidebar-start-collapsed .el-side .el-side-item span,
+            .sidebar-start-collapsed .el-side .el-side-group-label { display: none; }
+            @media (min-width: 821px) {
+                .assist-start-open .el-assist {
+                    width: var(--assist-w, 420px);
+                    border-inline-start-width: 1px;
+                    transition: none;
+                }
+            }
+        

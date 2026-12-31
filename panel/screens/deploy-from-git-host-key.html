@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="h-full"><head>
+<meta charset="utf-8">
+<title>deploy-from-git-host-key</title>
+<link rel="stylesheet" href="../assets/580c8ec3857e16a0.css">
+<link rel="stylesheet" href="../assets/03cdc6f3ad4be074.css">
+<link rel="stylesheet" href="../assets/2b3c94aa3e5074c3.css">
+<link rel="stylesheet" href="../assets/211094a2475acde7.css">
+<link rel="stylesheet" href="../assets/34a90b68c1e38985.css">
+<link rel="stylesheet" href="../assets/b31949cf1574d26d.css">
+<link rel="stylesheet" href="../assets/a723588960845bdb.css">
+<link rel="stylesheet" href="../assets/763ef0ac31755b30.css">
+<link rel="stylesheet" href="../assets/cda576ae8ee6207b.css">
+<link rel="stylesheet" href="../assets/3b303c31c9e963ca.css">
+<link rel="stylesheet" href="../assets/0af2078f33736ef4.css">
+<link rel="stylesheet" href="../assets/5969f497d9158d76.css">
+<link rel="stylesheet" href="../assets/d5b69b157b09be19.css">
+<link rel="stylesheet" href="../assets/40d75b689558f6cf.css">
+</head>
+    <body>
+                <div class="el-shell ">
+                            <aside class="el-side">
+                                        <a class="el-side-brand" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-[22px]" data-theme-slot="mark" data-theme-ground="dark"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1m0 12h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1m10-4h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1m0-8h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1"></path></svg>
+                                                <span dir="auto"><span data-theme-slot="name">Control Panel</span></span>
+                    </a>
+                                        <div class="el-side-scroll">
+<div class="el-side-grp">
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 12H3l9-9l9 9h-2M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"></path><path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path></g></svg>
+    <span>Home</span>
+</a>
+    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">General</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 0 0-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 0 0-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 0 0-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 0 0-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 0 0 1.066-2.573c-.94-1.543.826-3.31 2.37-2.37c1 .608 2.296.07 2.572-1.065"></path><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0-6 0"></path></g></svg>
+    <span>Settings</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3a12 12 0 0 0 8.5 3A12 12 0 0 1 12 21A12 12 0 0 1 3.5 6A12 12 0 0 0 12 3"></path><path d="M11 11a1 1 0 1 0 2 0a1 1 0 1 0-2 0m1 1v2.5"></path></g></svg>
+    <span>Password &amp; Security</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 8v4.172a2 2 0 0 0 .586 1.414l5.71 5.71a2.41 2.41 0 0 0 3.408 0l3.592-3.592a2.41 2.41 0 0 0 0-3.408l-5.71-5.71A2 2 0 0 0 9.172 6H5a2 2 0 0 0-2 2"></path><path d="m18 19l1.592-1.592a4.82 4.82 0 0 0 0-6.816L15 6m-8 4h-.01"></path></g></svg>
+    <span>Tags</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 12l5 5l-1.5 1.5a3.536 3.536 0 1 1-5-5zm10 0l-5-5l1.5-1.5a3.536 3.536 0 1 1 5 5zM3 21l2.5-2.5m13-13L21 3m-11 8l-2 2m5 1l-2 2"></path></svg>
+    <span>Integrations</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0m9-3h.01"></path><path d="M11 12h1v4h1"></path></g></svg>
+    <span>About</span>
+</a>
+                    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">Domains &amp; Services</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0m.6-3h16.8M3.6 15h16.8"></path><path d="M11.5 3a17 17 0 0 0 0 18m1-18a17 17 0 0 1 0 18"></path></g></svg>
+    <span>Domains</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zm0 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zm4-7v.01M7 16v.01"></path></svg>
+    <span>Services</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 17a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm12 0a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2zM9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2zM6 15v-1a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1m-6-6v3"></path></svg>
+    <span>DNS Records</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0-6 0"></path><path d="M13 17.5V22l2-1.5l2 1.5v-4.5"></path><path d="M10 19H5a2 2 0 0 1-2-2V7c0-1.1.9-2 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-1 1.73M6 9h12M6 12h3m-3 3h2"></path></g></svg>
+    <span>Certificates</span>
+</a>
+                    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">Applications</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 6a8 3 0 1 0 16 0A8 3 0 1 0 4 6"></path><path d="M4 6v6a8 3 0 0 0 16 0V6"></path><path d="M4 12v6a8 3 0 0 0 16 0v-6"></path></g></svg>
+    <span>Databases</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10v6m9-11v3m-2-3h4m-9 8H3m3-3h2l2-2h3.382a1 1 0 0 1 .894.553l1.448 2.894a1 1 0 0 0 .894.553H18v-2h2a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2v-2h-3v2a1 1 0 0 1-1 1h-3.465a1 1 0 0 1-.832-.445L8 16H6z"></path></svg>
+    <span>App Servers</span>
+</a>
+<a class="el-side-item is-active" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0-4 0M5 6a2 2 0 1 0 4 0a2 2 0 1 0-4 0m10 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0M7 8v8m2 2h6a2 2 0 0 0 2-2v-5"></path><path d="m14 14l3-3l3 3"></path></g></svg>
+    <span>Deployments</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 16.008V7.99a1.98 1.98 0 0 0-1-1.717l-7-4.008a2.02 2.02 0 0 0-2 0L4 6.273c-.619.355-1 1.01-1 1.718v8.018c0 .709.381 1.363 1 1.717l7 4.008a2.02 2.02 0 0 0 2 0l7-4.008c.619-.355 1-1.01 1-1.718M12 22V12m0 0l8.73-5.04m-17.46 0L12 12"></path></svg>
+    <span>Containers</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 5L7 19"></path></svg>
+    <span>Mounts</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 21L21 6l-3-3L3 18zm9-15l3 3M9 3a2 2 0 0 0 2 2a2 2 0 0 0-2 2a2 2 0 0 0-2-2a2 2 0 0 0 2-2m10 10a2 2 0 0 0 2 2a2 2 0 0 0-2 2a2 2 0 0 0-2-2a2 2 0 0 0 2-2"></path></svg>
+    <span>AI Site Builder</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm3 1h.01M9 8h.01"></path></svg>
+    <span>Web Applications</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 8l-4 4l4 4m10-8l4 4l-4 4M14 4l-4 16"></path></svg>
+    <span>Runtimes &amp; Tools</span>
+</a>
+                    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">Email &amp; Identity</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="m3 7l9 6l9-6"></path></g></svg>
+    <span>Addresses</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21A12 12 0 0 1 3.5 6A12 12 0 0 0 12 3a12 12 0 0 0 8.5 3c.568 1.933.635 3.957.223 5.89M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0m2-3.5V17m0 4v1.5m3.031-5.25l-1.299.75m-3.463 2l-1.3.75m0-3.5l1.3.75m3.463 2l1.3.75"></path></svg>
+    <span>Mail Policies</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="currentColor" d="m14 2l-3 1.5v16.44C7 19.5 4 17.46 4 15c0-2.25 2.5-4.15 6-4.78V8.19c-5.14.69-9 3.47-9 6.81c0 3.56 4.36 6.5 10 6.94h.09L14 20.5zm1 6.19v2.03c1.15.21 2.18.55 3.06 1L16.5 12l6.5 1.5l-.5-4.5l-2 1C19 9.12 17.12 8.47 15 8.19"></path></svg>
+    <span>OpenID Connect</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.46 20.846A12 12 0 0 1 3.5 6A12 12 0 0 0 12 3a12 12 0 0 0 8.5 3a12 12 0 0 1-.09 7.06M15 19l2 2l4-4"></path></svg>
+    <span>Domain User Auth Log</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0"></path><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0m12 3l3.35 3.35M9 15l-3.35 3.35m0-12.7L9 9m9.35-3.35L15 9"></path></g></svg>
+    <span>Sign-in Help Requests</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 7h3m-3 4h2m4.02-2.199l-.6 6A2 2 0 0 0 10.41 17h7.98a2 2 0 0 0 1.99-1.801l.6-6A2 2 0 0 0 18.99 7h-7.98a2 2 0 0 0-1.99 1.801"></path><path d="m9.8 7.5l2.982 3.28a3 3 0 0 0 4.238.202L20.3 8"></path></g></svg>
+    <span>Mail Relaying</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 6h11M9 12h11M9 18h11M5 6v.01M5 12v.01M5 18v.01"></path></svg>
+    <span>Mailing Lists</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5"></path><path d="m3 7l9 6l9-6m-3.999 12a2 2 0 1 0 4 0a2 2 0 1 0-4 0m2-3.5V17m0 4v1.5m3.031-5.25l-1.299.75m-3.463 2l-1.3.75m0-3.5l1.3.75m3.463 2l1.3.75"></path></g></svg>
+    <span>System Mailbox</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 5h10a2 2 0 0 1 2 2v10m-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2"></path><path d="m3 7l9 6l.565-.377M15 11l6-4M3 3l18 18"></path></g></svg>
+    <span>Sendmail Failures</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 8v4l2 2"></path><path d="M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5"></path></g></svg>
+    <span>Email Traffic Log</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 18H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.5"></path><path d="m3 6l9 6l9-6m-6 12h6m-3-3l3 3l-3 3"></path></g></svg>
+    <span>Outgoing Mail Queue</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0-6 0"></path><path d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0"></path></g></svg>
+    <span>Email Access Log</span>
+</a>
+                    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">Files</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2"></path></svg>
+    <span>File Manager</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 3v18l4-2.5v-13zM9.165 13.903L5 17.5l-2-1L7.333 12m1.735-1.802L16 3v5l-4.795 4.141"></path><path d="M16 16.5L5 6.5l-2 1L16 21"></path></g></svg>
+    <span>Code Editor</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0m12-6a3 3 0 1 0 6 0a3 3 0 1 0-6 0m0 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0m-6.3-7.3l6.6-3.4m-6.6 6l6.6 3.4"></path></svg>
+    <span>Shares</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 18.004H6.657C4.085 18 2 15.993 2 13.517s2.085-4.482 4.657-4.482c.393-1.762 1.794-3.2 3.675-3.773c1.88-.572 3.956-.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99M18 22l3.35-3.284a2.143 2.143 0 0 0 .005-3.071a2.24 2.24 0 0 0-3.129-.006l-.224.22l-.223-.22a2.24 2.24 0 0 0-3.128-.006a2.143 2.143 0 0 0-.006 3.071z"></path></svg>
+    <span>Backup</span>
+</a>
+                    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">System</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 7l5 5l-5 5m7 2h7"></path></svg>
+    <span>Terminal</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1-4.069 0l-.301-.301l-6.558 6.558a2 2 0 0 1-1.239.578L5.172 21H4a1 1 0 0 1-.993-.883L3 20v-1.172a2 2 0 0 1 .467-1.284l.119-.13L4 17h2v-2h2v-2l2.144-2.144l-.301-.301a2.877 2.877 0 0 1 0-4.069l2.643-2.643a2.877 2.877 0 0 1 4.069 0M15 9h.01"></path></svg>
+    <span>SSH</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 12a9 9 0 1 0-9.972 8.948q.48.051.972.052"></path><path d="M12 7v5l2 2m4.42 1.61a2.1 2.1 0 0 1 2.97 2.97L18 22h-3v-3z"></path></g></svg>
+    <span>Task Scheduler</span>
+</a>
+                    </div>
+<div class="el-side-grp">
+    <div class="el-side-group-label">Insights</div>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h4l3 8l4-16l3 8h4"></path></svg>
+    <span>Processes</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"></path><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0-2 0m2.41-1.41L16 8m-9 4a5 5 0 0 1 5-5"></path></g></svg>
+    <span>Resource Usage</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 17H3m3-7L3 7l3-3M3 7h18m-3 13l3-3l-3-3"></path></svg>
+    <span>Bandwidth</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 13a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zm12-4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1zM9 5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1zM4 20h14"></path></svg>
+    <span>AI Usage</span>
+</a>
+<a class="el-side-item" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2M9 9h1m-1 4h6m-6 4h6"></path></g></svg>
+    <span>Logging</span>
+</a>
+                    </div>
+                            </div>
+                </aside>
+                <div class="el-side-scrim"></div>
+            <div class="el-right">
+                                    <header class="el-top">
+                        <a class="el-top-brand" href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-[22px]" data-theme-slot="mark"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1m0 12h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1m10-4h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1m0-8h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1"></path></svg>
+                            <span dir="auto"><span data-theme-slot="name">Control Panel</span></span>
+                        </a>
+                        <button type="button" class="el-iconbtn el-top-toggle">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4 el-top-toggle-i el-top-toggle-i--collapse"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m11 7l-5 5l5 5m6-10l-5 5l5 5"></path></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4 el-top-toggle-i el-top-toggle-i--expand"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 7l5 5l-5 5m6-10l5 5l-5 5"></path></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4 el-top-toggle-i el-top-toggle-i--drawer"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                        </button>
+                        <div class="el-top-r">
+                                <div class="contents">
+        <button type="button" class="el-top-search">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-3.5 shrink-0"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0m18 11l-6-6"></path></svg>
+            <span class="el-top-search-placeholder">Search…</span>
+            <span class="el-top-search-kbd">
+                <kbd>Ctrl</kbd><kbd>K</kbd>
+            </span>
+        </button>
+    </div>
+    <button type="button" class="el-iconbtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4 dark:hidden"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0m-5 0h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7l-.7.7m0 11.4l.7.7m-12.1-.7l-.7.7"></path></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="hidden size-4 dark:!inline-block"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z"></path></svg>
+    </button>
+                                                            <form class="contents">
+    <button type="button" class="el-iconbtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 6.371C9 10.789 6.761 13 4 13m0-6.629h7"></path><path d="M5 9c0 2.144 2.252 3.908 6 4m1 7l4-9l4 9m-.9-2h-6.2M6.694 3l.793.582"></path></g></svg></button>
+    <ul class="el-menu hidden max-h-[70vh] overflow-y-auto" data-popper-placement="bottom-end" style="position: absolute; inset: 0px 0px auto auto; margin: 0px; transform: translate3d(-275px, 53px, 0px);">
+        <li>
+            <button type="submit" value="" class="el-menu-item">
+                <span class="el-menu-check">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-3.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12l5 5L20 7"></path></svg>                </span>
+                <span>Default (English (International))</span>
+            </button>
+        </li>
+        <li class="el-menu-sep" role="separator"></li>
+                    <li>
+                <button type="submit" value="ar" class="el-menu-item" lang="ar">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">العربية</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="de_DE" class="el-menu-item" lang="de-DE">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Deutsch</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="en_001" class="el-menu-item" lang="en">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">English (International)</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="en_US" class="el-menu-item" lang="en-US">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">English (United States)</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="es_ES" class="el-menu-item" lang="es-ES">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Español</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="fr_FR" class="el-menu-item" lang="fr-FR">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Français</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="id_ID" class="el-menu-item" lang="id-ID">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Bahasa Indonesia</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="it_IT" class="el-menu-item" lang="it-IT">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Italiano</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="ja_JP" class="el-menu-item" lang="ja-JP">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">日本語</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="jv_ID" class="el-menu-item" lang="jv-ID">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Basa Jawa</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="ko_KR" class="el-menu-item" lang="ko-KR">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">한국어</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="ms_MY" class="el-menu-item" lang="ms-MY">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Bahasa Melayu</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="pt_BR" class="el-menu-item" lang="pt-BR">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Português (Brasil)</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="ru_RU" class="el-menu-item" lang="ru-RU">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Русский</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="su_ID" class="el-menu-item" lang="su-ID">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Basa Sunda</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="tr_TR" class="el-menu-item" lang="tr-TR">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Türkçe</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="vi_VN" class="el-menu-item" lang="vi-VN">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">Tiếng Việt</span>
+                </button>
+            </li>
+                    <li>
+                <button type="submit" value="zh_CN" class="el-menu-item" lang="zh-CN">
+                    <span class="el-menu-check">
+                                            </span>
+                    <span dir="auto">简体中文</span>
+                </button>
+            </li>
+            </ul>
+</form>
+                                        <button type="button" class="el-iconbtn el-assist-launcher" aria-expanded="false">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2-2a2 2 0 0 1-2-2a2 2 0 0 1-2 2m0-12a2 2 0 0 1 2 2a2 2 0 0 1 2-2a2 2 0 0 1-2-2a2 2 0 0 1-2 2M9 18a6 6 0 0 1 6-6a6 6 0 0 1-6-6a6 6 0 0 1-6 6a6 6 0 0 1 6 6"></path></svg>
+    <span class="hidden sm:inline">AI</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4 el-assist-launcher-i"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 7l5 5l-5 5m6-10l5 5l-5 5"></path></svg>
+    <span class="el-assist-dot" hidden=""></span>
+</button>
+                                                                                                                                    <span class="el-top-user">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"></path><path d="M9 10a3 3 0 1 0 6 0a3 3 0 1 0-6 0m-2.832 8.849A4 4 0 0 1 10 16h4a4 4 0 0 1 3.834 2.855"></path></g></svg>
+                                        <span>tambora</span>
+                                    </span>
+                                                                <a class="el-iconbtn el-top-signout" href="#">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2"></path><path d="M9 12h12l-3-3m0 6l3-3"></path></g></svg>
+                                    <span class="hidden sm:inline">Sign out</span>
+                                </a>
+                                                    </div>
+                    </header>
+                                    <main class="el-main">
+                                                                                    <nav class="el-crumb mb-3">
+                                    <a href="#">Home</a>
+                                        <a href="#">Deployments</a>
+    <a href="#">tambora-supply-test</a>
+    <span>Set up</span>
+                                </nav>
+                                                    <div class="el-page-hd">
+                                <div>
+                                    <h1 class="el-page-title">
+                                                                                Set up tambora-supply-test
+                                    </h1>
+                                </div>
+                                <div class="el-page-actions">
+                                                                    </div>
+                            </div>
+                                <p class="text-(--text-3) mb-4">
+        From ssh://git@git.tambora-supply.test/tambora/site.git, branch main, to
+            <a href="#">tambora-supply.test</a>.
+    </p>
+    <div class="el-masonry is-packed" style="--masonry-col: 24rem; --masonry-gap: 1rem;">
+                <section class="el-sec el-sec-hic" style="grid-row-end: span 237;">
+            <header class="el-sec-hd">
+            <h3>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1-4.069 0l-.301-.301l-6.558 6.558a2 2 0 0 1-1.239.578L5.172 21H4a1 1 0 0 1-.993-.883L3 20v-1.172a2 2 0 0 1 .467-1.284l.119-.13L4 17h2v-2h2v-2l2.144-2.144l-.301-.301a2.877 2.877 0 0 1 0-4.069l2.643-2.643a2.877 2.877 0 0 1 4.069 0M15 9h.01"></path></svg>                Deploy key
+            </h3>
+                    </header>
+        <div class="el-sec-body"><p class="mb-3">
+            Add this public key to the repository as a deploy key, read-only (GitHub, Forgejo, Gitea: Settings, Deploy keys; GitLab: Settings, Repository, Deploy keys). It lets the panel fetch this repository and nothing else.
+        </p>
+                        <span class="copiable copiable-break-all">
+        <code class="copiable-text">ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAkYWGFRWyTNc61RF7YiDPS7pmwwzlR8ZVTtZHf+e4qG elpan-deploy-tambora-supply-test@server.test</code>
+                    <button type="button" class="copiable-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="copiable-icon"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path><path d="M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2"></path></g></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="copiable-icon-check"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12l5 5L20 7"></path></svg>
+            </button>
+            </span>
+            </div>
+</section>
+    <section class="el-sec el-sec-hic" data-state="pending" style="grid-row-end: span 298;">
+            <header class="el-sec-hd">
+            <h3>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3a12 12 0 0 0 8.5 3A12 12 0 0 1 12 21A12 12 0 0 1 3.5 6A12 12 0 0 0 12 3"></path><path d="M11 11a1 1 0 1 0 2 0a1 1 0 1 0-2 0m1 1v2.5"></path></g></svg>                Host key of git.tambora-supply.test
+            </h3>
+                            <div class="el-sec-actions">            <form class="inline">
+                <button type="submit" class="el-btn el-btn-ghost el-btn-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 11A8.1 8.1 0 0 0 4.5 9M4 5v4h4m-4 4a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4"></path></svg>
+                    <span>Scan again</span>
+                </button>
+            </form>
+        </div>
+                    </header>
+        <div class="el-sec-body"><p class="mb-3">    <span class="el-badge el-badge-warn">
+        Waiting for confirmation
+    </span>
+</p>
+                    <p class="mb-3">
+                Compare these fingerprints with the ones the forge publishes (its documentation, or ask its administrator) before you confirm them. A wrong key lets another server pose as the forge and hand the deployment code that runs as your account.
+            </p>
+            <ul class="mb-3 font-mono text-sm">
+                                    <li class="break-all">SHA256:uB/6Z7jZT2TvptL6ZnWDN23YkPmkKe6cT/1ofKNJzB8</li>
+                            </ul>
+                            <form>
+                                        <button type="submit" class="el-btn el-btn-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.46 20.846A12 12 0 0 1 3.5 6A12 12 0 0 0 12 3a12 12 0 0 0 8.5 3a12 12 0 0 1-.09 7.06M15 19l2 2l4-4"></path></svg>
+                        <span>The fingerprints match: trust this key</span>
+                    </button>
+                </form>
+                        </div>
+</section>
+</div>
+    <section class="el-sec el-sec-hic mt-4">
+            <header class="el-sec-hd">
+            <h3>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m8 9l3 3l-3 3m5 0h3"></path><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></g></svg>                Scripts
+            </h3>
+                    </header>
+        <div class="el-sec-body">            <p class="mb-3 text-(--text-3)">Once the host key is trusted, the panel can read the branch and suggest a build script.</p>
+        <form>
+            <div class="mb-2 py-2 px-4 -mx-4 el-form-row lg:grid lg:grid-cols-[200px_minmax(0,1fr)] lg:gap-4 lg:items-start"><label class="block mb-2.5 text-sm font-medium text-heading lg:pt-2.5 lg:mb-0">Publish folder</label><div class="min-w-0"><input type="text" placeholder="public" class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base block w-full px-3 py-2.5 shadow-xs focus:ring-brand focus:border-brand placeholder:text-body" value=""><p class="mt-1 text-sm text-body">The folder of the repository that is served. Empty for the repository's root; public for Laravel, dist for most site generators.</p></div>
+    </div>
+            <div class="mb-2 py-2 px-4 -mx-4 el-form-row lg:grid lg:grid-cols-[200px_minmax(0,1fr)] lg:gap-4 lg:items-start"><label class="block mb-2.5 text-sm font-medium text-heading lg:pt-2.5 lg:mb-0">Build script</label><div class="min-w-0"><textarea rows="6" class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base block w-full px-3 py-2.5 shadow-xs focus:ring-brand focus:border-brand placeholder:text-body font-mono"></textarea><p class="mt-1 text-sm text-body">Shell commands that build a new release, in its folder, before it goes live. They run as your account, with your files and databases. If one fails, the live release keeps serving.</p></div>
+    </div>
+            <div class="mb-2 py-2 px-4 -mx-4 el-form-row lg:grid lg:grid-cols-[200px_minmax(0,1fr)] lg:gap-4 lg:items-start"><label class="block mb-2.5 text-sm font-medium text-heading lg:pt-2.5 lg:mb-0">After-switch script</label><div class="min-w-0"><textarea rows="4" class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base block w-full px-3 py-2.5 shadow-xs focus:ring-brand focus:border-brand placeholder:text-body font-mono"></textarea><p class="mt-1 text-sm text-body">Shell commands that run as your account in the release once it is live, such as clearing a cache.</p></div>
+    </div>
+            <div class="mb-2 py-2 px-4 -mx-4 el-form-row lg:grid lg:grid-cols-[200px_minmax(0,1fr)] lg:gap-4 lg:items-start"><label class="block mb-2.5 text-sm font-medium text-heading lg:pt-2.5 lg:mb-0">Shared paths</label><div class="min-w-0"><textarea rows="3" class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base block w-full px-3 py-2.5 shadow-xs focus:ring-brand focus:border-brand placeholder:text-body font-mono" placeholder=".env
+storage/"></textarea><p class="mt-1 text-sm text-body">One per line: files and folders every release shares from ~/deploy/&lt;name&gt;/shared/, such as .env or storage/. A folder ends in /; without it the path is a file.</p></div>
+    </div>
+            <div class="flex flex-wrap gap-2">
+                <button type="submit" value="1" class="el-btn el-btn-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3-5a9 9 0 0 0 6-8a3 3 0 0 0-3-3a9 9 0 0 0-8 6a6 6 0 0 0-5 3"></path><path d="M7 14a6 6 0 0 0-3 6a6 6 0 0 0 6-3m4-8a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path></g></svg>
+                    <span>Save and deploy</span>
+                </button>
+                <button type="submit" class="text-(--primary-fg) bg-(--primary-bg) box-border border border-transparent shadow-xs font-medium text-sm leading-5 rounded-base px-4 py-2.5 hover:bg-(--primary-bg-hover) focus:ring-4 focus:ring-brand-medium focus:outline-none el-btn el-btn-ghost">Save</button>
+            </div>
+        </form>
+                    <p class="mt-4 mb-0 text-(--text-3)">
+                To deploy on every push, add the webhook shown on the Overview tab to the repository.
+            </p>
+            </div>
+</section>
+                                            </main>
+                            </div>
+                                    <aside class="el-assist">
+        <div class="el-assist-grip"></div>
+    <div class="el-assist-body">
+        <div class="agent-skeleton">Wait…</div>
+        <div class="p-4" hidden="">
+            <div class="el-alert el-alert-err" role="alert">
+            <span class="el-alert-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="1em" width="1em" class="size-4"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m12.802 2.165l5.575 2.389c.48.206.863.589 1.07 1.07l2.388 5.574c.22.512.22 1.092 0 1.604l-2.389 5.575c-.206.48-.589.863-1.07 1.07l-5.574 2.388c-.512.22-1.092.22-1.604 0l-5.575-2.389a2.04 2.04 0 0 1-1.07-1.07l-2.388-5.574a2.04 2.04 0 0 1 0-1.604l2.389-5.575c.206-.48.589-.863 1.07-1.07l5.574-2.388a2.04 2.04 0 0 1 1.604 0M12 8v4m0 4h.01"></path></svg></span>
+        <div class="el-alert-body">
+                The panel could not load the assistant. Close the panel and open it again.
+    </div>
+    </div>
+        </div>
+    </div>
+</aside>
+<div class="el-assist-scrim"></div>
+            </div>
+</body></html>

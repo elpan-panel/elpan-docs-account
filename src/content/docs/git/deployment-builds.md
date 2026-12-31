@@ -25,7 +25,7 @@ and the run's page shows each one with its log as it runs:
 A run that fails before the switch removes its own release, and the live
 release goes on serving as if nothing had happened.
 
-![A run that succeeded: every step done, and its log from the fetch to the check.](../../../assets/screens/deploy-from-git-run.png)
+![A run that succeeded: every step done, and its log from the fetch to the check.](../../../assets/screens/rendered/deploy-from-git-run.png)
 
 One run of a deployment builds at a time, and one of your account. A
 trigger that comes while a run is going waits behind it; a newer one
