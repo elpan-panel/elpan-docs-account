@@ -15,7 +15,8 @@ own. Your account has:
 
 Each asset is snapshotted automatically on its own schedule. A
 **snapshot** is a complete copy from one point in time, which you can
-restore or download.
+restore or download. Backups are incremental and deduplicated: each one uploads
+only what changed, and you can still restore any of them by itself.
 
 :::note[Not every day]
 By default the home directory and each mailbox are copied every three days,
