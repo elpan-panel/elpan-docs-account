@@ -85,6 +85,11 @@ There are two reset actions, separate by design:
 | **Reset credentials** | A lost or compromised password. | The current password stops working immediately and all sessions are signed out. You get a single-use setup link, valid for 7 days, to hand to the user as when you [invite them](../getting-started/invite-a-domain-user.md). The user has no password until they complete it. |
 | **Reset Authenticator App** | A lost authenticator device, with the backup codes lost too. | Removes the authenticator app and the backup codes, and the user's devices stop approving sign-ins, so the user can set up a new app. The password and passkeys stay. |
 
+Before you reset the authenticator app, look at **Backup codes left** on the
+user's **Authentication** tab. If it isn't 0, the user may only have
+forgotten that they saved codes: one of them signs in without a reset. You
+see the number, never the codes.
+
 ## Lockdown
 
 **Lock Down Domain User** is your response to a compromised domain user. One

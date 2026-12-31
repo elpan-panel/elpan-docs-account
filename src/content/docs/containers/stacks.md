@@ -15,9 +15,13 @@ volumes, environment variables and files, health checks, restart policies,
 :::caution[Read the import warnings]
 Not everything in the compose format is supported. Whatever isn't produces
 a **warning at import** that lists exactly what was skipped, so the result
-can differ from `docker compose up`. One notable gap: `${VARIABLE}`
-interpolation isn't applied.
+can differ from `docker compose up`.
 :::
+
+A variable in the file gets its default: `${TAG:-1.4}` is `1.4`. The panel
+reads no `.env` file next to the compose file, so a variable without a
+default has no value, and the import names it. Write its value in the
+compose text; put a password in a file that the service's `env_file` names.
 
 How a stack behaves:
 

@@ -18,16 +18,18 @@ The **Image** is a full reference such as `docker.io/library/nginx:latest`.
 A short name also works: `nginx` means the official image on Docker Hub.
 The panel pulls the image when the container first starts.
 
-:::caution[No registry credentials]
-The panel doesn't manage them. An image must be publicly available, or
-already present. For a private image, sign in and pull it yourself in the
-[terminal](../system/terminal.md) or over [SSH](../system/ssh.md), then
-create the container:
+:::note[Private images]
+Sign in to the registry once, in the [terminal](../system/terminal.md) or
+over [SSH](../system/ssh.md). With `--authfile`, the sign-in is saved in
+your home directory:
 
 ```bash
-podman login registry.example.com
-podman pull registry.example.com/myteam/myapp:1.4
+mkdir -p ~/.config/containers
+podman login --authfile ~/.config/containers/auth.json registry.example.com
 ```
+
+The panel then pulls the registry's images by itself. Without the option,
+Podman forgets the sign-in when nothing of your account runs anymore.
 
 To keep images of your own on your domain, see
 [Container registry](container-registry.md).
@@ -45,6 +47,16 @@ website URL, publish a port and attach it to the site with a
 public side. As a shortcut, the port's page in the Podman section offers
 to create the mount for you.
 :::
+
+## Networks
+
+**Networks** takes one name per line. Containers on the same network reach
+each other by container name, e.g. an app that connects to `redis:6379`, with
+no published port in between. The panel creates a network that doesn't exist
+yet. A container without one is on Podman's default network, where names
+don't resolve.
+
+If the containers belong together, a [stack](stacks.md) does this for you.
 
 ## Volumes
 

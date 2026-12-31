@@ -22,7 +22,15 @@ The panel doesn't update images automatically.
 | Your tag | How to update |
 | --- | --- |
 | A pinned tag, e.g. `postgres:16.3` | Change the tag and save. The runtime pulls the new image at the next start. |
-| A moving tag, e.g. `latest` | Remove the downloaded image in Podman's **Images** section, then restart the container to force a new pull. |
+| A moving tag, e.g. `latest` or `17` | Select **Update Image** on the container, or **Update Images** on the stack. |
+
+**Update Image** asks the registry for what the tag means now, and restarts
+the container only if that differs from what it runs. If the download fails,
+the container keeps running the image it has. A stopped container stays
+stopped and uses the new image at its next start.
+
+The replaced image stays on your account and counts toward your storage
+until you remove it in Podman's **Images** section.
 
 :::tip
 A pinned tag plus a deliberate update gives a predictable result.

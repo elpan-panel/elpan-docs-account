@@ -42,8 +42,9 @@ its mail and websites by a [move](../migration/move-a-domain.md) instead,
 which its owner approves.
 
 :::tip[A name below one of your domains needs no proof]
-With `example.com` in your account, `shop.example.com` is added as a domain
-of its own at once: you control it already. It counts against your limit.
+With `example.com` in your account, you can add `shop.example.com` as a
+domain of its own without a proof: you control it already. It counts
+against your limit.
 :::
 
 ## Show that you control the domain
@@ -117,11 +118,15 @@ The name server proof covers that case, and the check says so.
 | | |
 | --- | --- |
 | **Check now** | Checks at once and takes up to 20 seconds. One request can be checked once a minute, and the account 30 times an hour. |
+| **Adding the domain**, once a proof holds | Usually less than a minute, longer on a busy server. You can leave the page: the work goes on without it. |
 | **The panel's own checks** | Every 5 minutes in the first hour, every 30 minutes until the end of the first day, then every 2 hours. |
 | **The end of a request** | 7 days after you asked, a request with no proof becomes **Expired**. Ask again to start over, with a new token. |
 
 A TXT record is usually seen within minutes, as soon as the DNS host
 publishes it. A change of name servers at a registrar can take hours.
+
+If the server restarts while your domain is being added, the panel goes on
+with it within about 15 minutes and tells you by mail how it ended.
 
 **What the check saw** says what each proof found on the last check, e.g.
 that there's no TXT record yet at `_elpan-verify.example.com`, or that the
@@ -183,6 +188,12 @@ key: `dns:readwrite` to ask, check and cancel, `dns:readonly` to read.
 | `GET /api/v1/domain-claims`, `GET /api/v1/domain-claims/{id}` | The requests, with `state` (`pending`, `verified`, `provisioned`, `failed`, `expired`, `cancelled`), `method` (`txt`, `ns`, `parent-domain`), `lastResult` and `nextCheckAvailableAt`. |
 | `POST /api/v1/domain-claims/{id}/checks` | **Check now**. |
 | `DELETE /api/v1/domain-claims/{id}` | **Cancel**. |
+
+A proof that holds makes the request `verified`: the domain is being added,
+and you can't use it yet. Read the request again every few seconds until it
+is `provisioned`, with the domain's `dnsZoneServiceId`, or `failed`, with
+the reason in `lastResult`. A name below one of your domains is `verified`
+in the answer to the `POST` that asks for it.
 
 | Status and `code` | When |
 | --- | --- |
