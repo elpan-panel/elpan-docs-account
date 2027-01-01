@@ -73,7 +73,7 @@ executing scripts uploaded by another script.*
 
 A CGI program is also refused when the web user can change it or can write
 the folder it's in, and when you don't own it. A refused CGI program
-answers **403 Forbidden**.
+answers **500 Internal Server Error**.
 
 A script the website wrote that you don't recognize is probably planted:
 see [files the website may have planted](../files/website-scripts.md#files-the-website-may-have-planted).

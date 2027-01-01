@@ -152,11 +152,11 @@ programs, and use `index.cgi` as its index page. It's off by default: such
 a file then answers **403 Forbidden**, and its source isn't shown.
 
 A program runs as the [web user](../web-hosting/user-security-model.md),
-with everything that user can reach, and outside every check the server
-makes on PHP. So turn it on only for a website that uses CGI, and keep the
-programs [read-only to the website](../web-hosting/user-security-model.md#which-scripts-the-web-server-runs):
-a program the website owns, or one in a folder or file it can write, is
-refused.
+with everything that user can reach, so turn it on only for a website that
+uses CGI. Keep the programs
+[read-only to the website](../web-hosting/user-security-model.md#which-scripts-the-web-server-runs):
+a program the website owns, can change, or whose folder it can write is
+refused, and answers **500 Internal Server Error**.
 
 ### Form messages go to
 
