@@ -1,6 +1,6 @@
 ---
 title: Backups
-description: "How assets and snapshots work, what's backed up and what isn't, and the difference between restoring in place and downloading a snapshot."
+description: "How assets and snapshots work, what's backed up and what isn't, how to get an older version of one file back, and the difference between restoring in place and downloading a snapshot."
 sidebar:
   order: 5
 ---
@@ -25,9 +25,10 @@ it. **Next Earliest Backup** on the asset's page says when the next one is
 due.
 :::
 
-:::tip[Deleted one file a moment ago?]
-Look in the [trash](file-manager.md#the-trash) of the file manager first.
-It's faster than a snapshot.
+:::tip[One file, not everything?]
+If you deleted it, look in the [trash](file-manager.md#the-trash) of the file
+manager first. If it was changed or overwritten, get
+[an older version](#get-an-older-version-of-a-file-back) from the backups.
 :::
 
 :::note[The policy is fixed]
@@ -74,16 +75,40 @@ panel's [databases](../development/databases.md), which are exported
 properly.
 :::
 
+## Get an older version of a file back
+
+In the file manager, right-click the file and select **History from Backup**.
+You get the versions that the backups hold, to look at, compare with the file
+as it is now, download, or restore.
+
+If you aren't sure which version you want, restore a copy beside the file. If
+you replace the file, the present one goes to the
+[trash](file-manager.md#the-trash), so you can change your mind. When the file
+was deleted and is no longer in the trash either, create an empty one with the
+same name in the same folder, and ask for the history of that.
+
+- **The newest version can be days old.** The history has what was there when a
+  backup was made, not every change you saved. Before you edit something
+  important, [back up now](#back-up-now).
+- **A file with a new name starts a new history.** To see the older one, give
+  the file its old name or put it back in its old folder for a moment.
+- **A setting in a file can belong to data that has changed since.** An older
+  configuration file of a website may name a database or a password that no
+  longer exists. Compare before you replace it.
+
+A database has no history of this kind, nor does a mailbox: restore those from
+a snapshot.
+
 ## Restore
 
 | | Restore in place | Download the snapshot |
 | --- | --- | --- |
 | **What it does** | Restores the whole asset (the home directory, the database, or the mailbox) from the snapshot. For the home directory, that is every website in your account, not one. | Gives you a compressed archive to take what you need from. |
 | **Anything made after the snapshot** | For a database: removed, e.g. the orders taken since. For a home directory or mailbox: kept. Only if you tick **Remove files created after this snapshot (clean restore)** is it removed. | Unchanged. |
-| **Right for** | Real damage: a failed upgrade, a compromise, a large deletion. | One file you need back, and a copy of important state kept away from the server. |
+| **Right for** | Real damage: a failed upgrade, a compromise, a large deletion. | One site or folder you need back, and a copy of important state kept away from the server. |
 
 :::danger[A restore is in place and overwrites current data]
-The confirmation step asks you to accept that. Tick **Remove files created after this snapshot (clean restore)** when you recover from an attack: then the files an attacker added after the snapshot are deleted too. What the backups leave out isn't touched, and an attacker can hide files there: afterwards, empty the `cache` and `tmp` directories of your sites, and look for files that don't belong, such as `.php` files in a `logs` directory. For one file or one site you need back, download the snapshot instead.
+The confirmation step asks you to accept that. Tick **Remove files created after this snapshot (clean restore)** when you recover from an attack: then the files an attacker added after the snapshot are deleted too. What the backups leave out isn't touched, and an attacker can hide files there: afterwards, empty the `cache` and `tmp` directories of your sites, and look for files that don't belong, such as `.php` files in a `logs` directory. For one site you need back, download the snapshot instead; for one file, [get an older version](#get-an-older-version-of-a-file-back).
 :::
 
 A restore runs in the background and streams its progress live. Leaving the page does not interrupt it; returning to the asset's page shows the running task or its outcome. While a database is restored, applications can't sign in to it.

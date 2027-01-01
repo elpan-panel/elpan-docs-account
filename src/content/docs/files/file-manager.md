@@ -282,8 +282,9 @@ save.
 
 :::caution[Overwrite]
 **Overwrite** saves your text over the other change, which is lost: the
-file manager keeps no earlier version of the file. Compare first when you
-don't know what changed.
+file manager keeps no earlier version of the file, and a
+[backup](backups.md#get-an-older-version-of-a-file-back) has the change only
+if one was made in between. Compare first when you don't know what changed.
 :::
 
 :::note
