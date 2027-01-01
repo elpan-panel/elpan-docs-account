@@ -43,8 +43,11 @@ Only the **last** extension of a file name counts: with `.php` mapped,
 `photo.php.jpg` is served as an image, never run. A file named only `.php`,
 or ending in `.php.`, isn't PHP either.
 
-If the version you name isn't installed on the server, `.php` files run
-with the default version, never shown as text.
+If the version you name isn't installed on the server, `.php` files don't run:
+visitors get an error page that says the PHP version isn't available. Name a
+version the server has. Versions PHP itself no longer
+supports, such as 7.4, are there only if the server's administrator has added
+them.
 
 :::note[In an `.htaccess` the website can write]
 There the line may only name `.php`: any other extension on it is left out,

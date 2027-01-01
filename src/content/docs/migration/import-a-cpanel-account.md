@@ -51,7 +51,7 @@ the import would do with each thing: every domain with its websites,
 mailboxes, forwarders, certificate and databases, then the warnings, then
 what stays behind and why. Read the warnings before you go on: a domain
 whose [mail is elsewhere](#a-domain-whose-mail-is-elsewhere), a PHP version
-this server doesn't have, a database that can't come, a backup made
+Elpan doesn't have, a database that can't come, a backup made
 without its home directory or its mail. `elpan-migrate --json cpanel
 inspect` gives the same as JSON.
 
@@ -95,7 +95,7 @@ look in the old mailboxes once the DNS points here.
 | The main domain, addon domains, subdomains with a zone of their own | A domain each, with its zone and the records you made: TXT, CNAME, SRV, CAA, addresses that aren't the old server's, MX that point elsewhere. The records this server makes itself (SOA, NS, the website's and mail's records, SPF, DKIM, autodiscover) and cPanel's own (`cpanel.`, `webmail.`, `_cpanel-dcv…`) are left out. |
 | Document roots, subdomains, parked and addon domains in the same domain | A website with the same document root, e.g. `~/public_html`, and its aliases. |
 | A wildcard (`*.example.com`) that served the same files as `example.com` | The website `example.com` set to [Serve every subdomain](../domains-and-services/services.md#subdomains). |
-| The PHP version of each site | An `AddHandler` line in the document root's `.htaccess` ([PHP](../development/php.md#choose-the-version-for-a-site)), with cPanel's handler lines removed. This server has PHP 5.6, 7.4 and 8.0 to 8.6; another version gets the next newer one, with a warning. |
+| The PHP version of each site | An `AddHandler` line in the document root's `.htaccess` ([PHP](../development/php.md#choose-the-version-for-a-site)), with cPanel's handler lines removed. A version other than 5.6, 7.4 and 8.0 to 8.6 gets the next newer one, with a warning. Versions before 8.3 are an option of the server: where the one named is missing, the site shows an error page until the administrator adds it or you name another. |
 | Mail accounts | Mailboxes with their [password](#mailbox-passwords), quota and suspension, and their mail with its folders. Each message keeps its IMAP UID, so IMAP apps don't download it again ([POP3 apps do](#mail-apps-after-the-move)). |
 | Forwarders | Forwarders. One that fails with a message (`:fail:`) becomes a [rejector](../email/addresses.md#rejector) with that message. |
 | MySQL databases | MariaDB databases, [renamed after your account](#databases). |
