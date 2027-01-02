@@ -114,4 +114,6 @@ settings](../../domains-and-services/services.md#form-messages-go-to)).
   email address in the form.
 
 The form has a hidden field that catches most bots, and the server limits
-how many messages one visitor, and one website, can send in a short time.
+how many messages one visitor, and one website, can send. [Contact
+forms](../../web-hosting/contact-forms.md) has the limits, and how to put
+the same form on a website you write yourself.

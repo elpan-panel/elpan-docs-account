@@ -160,13 +160,14 @@ refused, and answers **500 Internal Server Error**.
 
 ### Form messages go to
 
-The mailbox that gets what visitors send through a contact form
-[AI Site Builder](../ai/site-builder/publish.md#contact-forms) made on this
-website: one of your mailboxes, or your
+The mailbox that gets what visitors send through the website's [contact
+form](../web-hosting/contact-forms.md): one of your mailboxes, or your
 [System Mailbox](../email/system-mailbox.md). Left at the default, it's
 the first of your mailboxes on the website's domain, or the System
 Mailbox when the domain has none; the setting shows which address that
-is.
+is. It's for a form that posts to the server, such as the one AI Site
+Builder makes. A form with its own handler, such as a WordPress plugin's,
+doesn't use it.
 
 ### Preview URL
 
