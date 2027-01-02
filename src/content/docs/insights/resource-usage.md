@@ -41,11 +41,15 @@ the same way: kept apart from your files, subtracted from your
 allocation like the databases, and shown on their own line in
 **Storage Breakdown**.
 
-Mail and logs aren't in your home directory. They're in directories
+Mail, logs and `/tmp` aren't in your home directory. They're
 [beside it](../web-hosting/user-security-model.md#directory-layout), and
 they count against the same quota as your files. So when the
 [file manager](../files/file-manager.md) can't account for all of your
-storage, look at your mailboxes.
+storage, look at your mailboxes, and at the figure for
+[`/tmp`](../web-hosting/user-security-model.md#what-your-programs-see-of-the-server)
+here. You can delete your own files in `/tmp` from the
+[terminal](../system/terminal.md); what's left goes after 10 days without
+use.
 
 ## Usage by service
 

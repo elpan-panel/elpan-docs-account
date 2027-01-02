@@ -28,7 +28,7 @@ How a stack behaves:
 - The members share a network namespace. They reach each other on
   `localhost`, and the service names from the compose file also resolve.
 - Published ports from all members bind your account's private IP address,
-  as usual. Expose them with [mounts](../web-hosting/mounts.md).
+  as usual: `private.internal` in your own programs. Expose them with [mounts](../web-hosting/mounts.md).
 - `depends_on` sets the start order. With `condition: service_healthy`, a
   member waits until its dependency's health check passes.
 - A named volume gets the stack name as a prefix, e.g. `mystack_pgdata`,

@@ -16,7 +16,7 @@ Your account as a whole is capped on:
 
 | Limit | Covers |
 | --- | --- |
-| **Storage** | Everything your account keeps on the server: the files in your home directory, your mail, your websites' logs, your databases, and your mailing list archives. |
+| **Storage** | Everything your account keeps on the server: the files in your home directory, your mail, your websites' logs, your temporary files in `/tmp`, your databases, and your mailing list archives. |
 | **Bandwidth** | What your account and the internet exchange, if your provider set a limit. When it is used up, your websites may stop until there is more: [Bandwidth](../insights/bandwidth.md#when-your-bandwidth-is-used-up). |
 | **Memory**, **CPU** | All your processes together: app servers, containers, cron jobs, and terminal sessions. |
 | **Process count** | How many processes can run at once. |

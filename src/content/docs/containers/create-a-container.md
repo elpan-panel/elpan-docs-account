@@ -41,8 +41,10 @@ To keep images of your own on your domain, see
 optionally with `/udp`.
 
 :::note[A published port is not open to the Internet]
-It binds your account's **private IP address**. To serve a container on a
-website URL, publish a port and attach it to the site with a
+It binds your account's **private IP address**, which your app servers,
+scripts and other containers reach as
+[`private.internal`](../web-hosting/user-security-model.md#your-private-address-has-a-name).
+To serve a container on a website URL, publish a port and attach it to the site with a
 **Mount Port** [mount](../web-hosting/mounts.md); the panel's proxy handles TLS and the
 public side. As a shortcut, the port's page in the Podman section offers
 to create the mount for you.

@@ -12,9 +12,10 @@ account's **Private IP Address** (shown on the panel's home page), not
 every address of the server. The same holds for pods, `podman-compose`,
 `docker-compose` through the Podman socket, and `podman kube play`.
 
-- **Reach the port at your private address**, e.g.
-  `curl http://10.64.12.34:8080/`, from a shell or from another of your
-  containers. `localhost:8080` doesn't answer.
+- **Reach the port at `private.internal`**, e.g.
+  `curl http://private.internal:8080/`, from a shell or from another of your
+  containers. [The name](../web-hosting/user-security-model.md#your-private-address-has-a-name)
+  stands for your private address. `localhost:8080` doesn't answer.
 - **Put it on a website** with a **Mount Port** [mount](../web-hosting/mounts.md), the
   same as a port of a container the panel runs.
 - **An address in the command wins.** `-p 127.0.0.1:8080:80` binds
@@ -37,7 +38,7 @@ address to make it private.
 
 :::caution[`host.containers.internal` doesn't reach a published port]
 That name doesn't lead to your private address. To reach another container's
-published port, connect to the private address itself. Containers that
+published port, connect to `private.internal`. Containers that
 always talk to each other don't need a published port: put them in one network
 (`podman network create`, then `--network` on each) or in one pod, and
 connect by container name or on `localhost`. A compose file puts its
