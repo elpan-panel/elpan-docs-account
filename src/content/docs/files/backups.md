@@ -18,11 +18,12 @@ Each asset is snapshotted automatically on its own schedule. A
 restore or download. Backups are incremental and deduplicated: each one uploads
 only what changed, and you can still restore any of them by itself.
 
-:::note[Not every day]
-By default the home directory and each mailbox are copied every three days,
-and each database once a week. Work from after the last snapshot isn't in
-it. **Next Earliest Backup** on the asset's page says when the next one is
-due.
+:::note[Databases and mailboxes: not every day]
+Usually the home directory is copied every day, each mailbox every three days,
+and each database once a week; your hosting provider may have set another
+schedule. Work from after the last snapshot isn't in it, and a website's
+database is often older than its files. **Next Earliest Backup** on the
+asset's page says when the next one is due.
 :::
 
 :::tip[One file or folder, not everything?]
@@ -38,6 +39,11 @@ tables, [restore the database into a new one](#restore-a-database-into-a-new-one
 Each asset's page shows its schedule, retention rules (how many daily,
 weekly, and monthly snapshots are kept), and exclusion list. None of them
 can be edited.
+
+The rules count snapshots, not days: 7 daily snapshots of a home directory
+copied every day are the last week, and 7 of a mailbox copied every three days
+the last three weeks. The weekly and monthly ones go further back, with one
+snapshot for each week or month.
 
 The system's job is to make backups happen without anyone having to
 remember them. Yours is only the recovery.
