@@ -124,7 +124,33 @@ line applies: `Options All -Indexes` switches on what the site allows of
 :::
 
 The server never serves an `.htaccess` or `.user.ini` file: a request for
-one gets **403 Forbidden**.
+one gets **403 Forbidden**. Compressed and alternate database dumps
+(`.sql`, `.sql.gz`, `.sql.zip`, `.sql.bz2`, `.sql.xz`, `.sql.tar.gz`,
+`.dump`, `.rdb`) are also denied by default. If you intentionally publish
+SQL files for download in a specific folder, re-enable them in that folder's
+`.htaccess` with an explicit `<FilesMatch>` block:
+
+```apache
+<FilesMatch "(?i)\.sql(?:\.(?:gz|zip))?$">
+    Require all granted
+</FilesMatch>
+```
+
+### No-script folders
+
+Upload directories never need to run PHP or CGI scripts, even if a migrated
+or copied file inside them belongs to your login user. On a website's edit
+page you can configure **No-Script Folders** (paths relative to the document
+root, one per line). Any request for a PHP or CGI script inside those folders
+returns **403 Forbidden** at the web server level and cannot be undone by an
+`.htaccess` in the folder, while images, PDFs, and other assets are served
+normally.
+
+For detected applications — including WordPress (`wp-content/uploads`,
+`wp-content/upgrade`), Drupal, Joomla, MediaWiki, phpBB, and PrestaShop —
+the panel blocks scripts in their upload folders automatically. You can turn
+**Block Scripts in Application Upload Folders** off on the website's edit
+page if a site needs an exception.
 
 :::note
 TLS is the one thing you never set up. The panel

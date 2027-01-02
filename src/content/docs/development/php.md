@@ -118,10 +118,21 @@ applies.
 The web server and the `php` command both read these files, so a setting
 applies to your site and your scripts alike.
 
+:::note[`.user.ini` files are disabled]
+Per-directory `.user.ini` files in a website's document root are disabled
+globally (`user_ini.filename` is empty), because PHP-FPM reads them without
+checking who owns the file. Put custom PHP directives in `~/.config/php/` or
+`~/.config/php83/` instead. Code-execution INI hooks (`auto_append_file`,
+`output_handler`, `zlib.output_handler`, `mail.force_extra_parameters`,
+`unserialize_callback_func`, and `assert.callback`) are also locked off; to
+run a custom prepend or `register_shutdown_function()` hook, put it in
+`~/.config/php/prepend.php`.
+:::
+
 :::note
-Some values are already set for you, and overriding them isn't useful:
-sessions, temporary files, and uploads point at directories in your home
-directory.
+Some values are already set for you: temporary files and uploads point at
+directories in your home directory, and `session.save_path` defaults to
+`~/.local/state/sessions`.
 :::
 
 ## Extensions and phpinfo
@@ -136,8 +147,7 @@ the effective value of this setting?", more reliable than working out which
 
 The page runs PHP the way your sites run it: as your web user, with your
 `.ini` files from `~/.config/php/` and `~/.config/php83/`, so it shows the
-settings your sites get. The one exception is a site directory's
-`.user.ini`, which doesn't apply because the page isn't in a site.
+exact settings your sites get.
 
 :::tip[If a setting you wrote doesn't appear]
 The usual causes:
