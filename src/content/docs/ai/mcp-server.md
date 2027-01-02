@@ -82,6 +82,7 @@ itself manages:
 | --- | --- |
 | **Applications and services** | Databases and database servers, app servers, containers and pods, websites and the mounts that route to them, services on your domains, and TLS certificates. |
 | **Files** | Read, write, list, copy, move, archive, extract, and the trash. This is what lets a client edit your site's code the way it edits a local project. |
+| **Backups** | Back up now, look into a snapshot, and [restore parts of it](../files/backups.md#from-the-api-an-ai-tool-or-the-assistant) after a preview. |
 | **Email** | Addresses (domain users, send-only addresses, forwarders, groups, mailing lists, rejectors, and relayers), app passwords, and the traffic, access, and failure logs. |
 | **DNS** | List, view, replace, and delete record sets; export a zone. Ask for a new domain, check and cancel the request ([Add a domain](../domains-and-services/add-a-domain.md)). No tool removes a domain: that's for you, on its **Remove** page, or for your provider when your domain limit is 0. |
 | **The account itself** | Shares, processes and signals, resource usage, [AI usage](../insights/ai-usage.md), identity-provider clients, and the global search behind the panel's <kbd>Ctrl</kbd>+<kbd>K</kbd> box. |
@@ -120,11 +121,13 @@ consent, and the confirmation policy the client applies before it writes.
 
 A scope has the form `resource:access`, e.g. `database:readonly`,
 `file:readwrite`, `dns:readwrite`, plus two umbrella scopes,
-`all:readonly` and `all:readwrite`. Write access includes read access.
+`all:readonly` and `all:readwrite`. Write access includes read access. The
+umbrella scopes leave out your files (`file:…`) and restoring from backups
+(`snapshot:…`), which you approve by name.
 
 :::caution[Approve the smallest set that works]
 A client that only answers questions about your setup doesn't need write
-scopes. A connection with `all:readwrite` can do anything you can.
+scopes. With `all:readwrite` it can change or delete nearly everything you can.
 :::
 
 Beyond scopes, the confinement is the same as everywhere in the panel: the

@@ -55,7 +55,8 @@ unless you opt in to skip asking for the rest of that conversation:
   commands in that conversation without showing the card.
 
 Both checkboxes apply to **that conversation only** (for the current browser
-session). The assistant still asks in any other conversation, and it never
+session). The assistant still asks in any other conversation, it always asks
+before it restores [from a backup](../files/backups.md), and it never
 auto-answers a question it asks you.
 
 Two more properties complete the safety model:

@@ -31,5 +31,6 @@ you delete the user.
 
 :::caution[This doesn't restore a single message]
 A message a user deletes inside their mailbox follows that mailbox's trash
-rules, in webmail or in their client. It doesn't come here.
+rules, in webmail or in their client. It doesn't come here. To get it back,
+[restore its mail folder](../files/backups.md#restore-mail-folders).
 :::

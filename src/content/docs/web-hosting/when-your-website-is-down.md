@@ -49,14 +49,15 @@ visitor saw [days ago](../insights/logs.md#find-a-request-by-its-id).
 
 ## Put back an earlier copy
 
-If nothing else helps, [restore](../files/backups.md#restore) the site from
-the last snapshot before the problem.
+If nothing else helps, restore
+[the folder of the site](../files/backups.md#restore-files-and-folders) from
+the last snapshot before the problem. The other sites in your account stay as
+they are.
 
-:::danger[A restore isn't an undo button for one site]
-A restore of the home directory puts back every site in your account, and
-the site's database is a separate restore. Orders, posts, and comments made
-after the snapshot are lost when you restore the database. Ask for help first
-if you aren't sure.
+:::danger[The site's database is a separate restore]
+Orders, posts, and comments made after the snapshot are lost when you
+[restore the database](../files/backups.md#restore-everything). Ask for help
+first if you aren't sure.
 :::
 
 ## Ask for help
